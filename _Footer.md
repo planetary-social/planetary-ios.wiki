@@ -1,1 +1,1 @@
-Planetary: Resilient technology for human connection
+[Planetary](https://planetary.social): Resilient technology for human connection
