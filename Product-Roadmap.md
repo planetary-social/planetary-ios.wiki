@@ -1,8 +1,8 @@
-Things in the planetary roadmap:
+Features and projects on the Planetary roadmap include:
 
 * Android App
 * Support for likes
 * Support for emoji likes
 * Link to profiles
-* generate peer invite
-* web publishing
+* Generate peer invite
+* Web publishing
