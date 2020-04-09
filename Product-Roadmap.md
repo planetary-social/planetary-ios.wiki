@@ -1,8 +1,13 @@
 Features and projects on the Planetary roadmap include:
 
-* Android App
-* Support for likes
-* Support for emoji likes
-* Link to profiles
-* Generate peer invite
-* Web publishing
+
+- Adding support for likes👍 and emoji reactions. 🎉
+- Adding support for additional media,  including audio and video embedding. 
+- Improving our markdown rendering
+- Improving the welcome process with things like freestanding URLs for individual profiles, a tool to generate peer invites.
+- Testing and developing support for editing and deleting posts.
+- Publishing individual feeds to the Web
+- Subscription-based content management
+
+And we are committed to building an Android App that is just as robust as our iOS app. 
+
