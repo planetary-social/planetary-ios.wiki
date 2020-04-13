@@ -1,3 +1,1 @@
-This page is where we track and document know bugs or issues with the Planetary code base.
-
-(And yes, we do know there are issues now, but we'll be using this space to document those that a lot of beta testers are hitting.)
+We know there are issues! And as we get more bug reports and feature requests from you, our users, we'll document them here so you know what we're already working on. Until then, please [let us know](https://github.com/planetary-social/planetary-ios/issues) what needs to be improved!
