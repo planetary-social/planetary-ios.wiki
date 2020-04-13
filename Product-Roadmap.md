@@ -4,7 +4,8 @@ Features and projects on the Planetary roadmap include:
 - Adding support for likes👍 and emoji reactions. 🎉
 - Adding support for additional media,  including audio and video embedding. 
 - Adding support for "reblogs"
-- Exposing existing support for account migration, private messaging, private groups 
+- Exposing existing support for account migration -- you can copy and move your identity by copying your public/private key but we don't have user facing documentation of this yet. 
+- Exposing existing support for private messaging, private groups 
 - Exposing existing support for multiple identities / account switching. '
 - Expose carrying your user identity between apps with documentation to prevent breaking into an irreconcilable fork. 
 - Improving our markdown rendering
