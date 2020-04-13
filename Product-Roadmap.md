@@ -3,6 +3,9 @@ Features and projects on the Planetary roadmap include:
 
 - Adding support for likes👍 and emoji reactions. 🎉
 - Adding support for additional media,  including audio and video embedding. 
+- Adding support for "reblogs"
+- Exposing existing support for account migration, private messaging, private groups 
+- Exposing existing support for multiple identities / account switching. 
 - Improving our markdown rendering
 - Improving the welcome process with things like freestanding URLs for individual profiles, a tool to generate peer invites.
 - Testing and developing support for editing and deleting posts.
