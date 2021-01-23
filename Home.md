@@ -4,6 +4,7 @@ We are thrilled to have you testing Planetary with us! If you’ve found a bug, 
 
 If you have ideas and you want to know whether or not they’re already on our roadmap, definitely take a look at [our wiki](https://github.com/planetary-social/planetary-ios/wiki) pages. 
 
+* [User Support](https://github.com/planetary-social/planetary-ios/wiki/Planetary-Support)
 * [Known Issues](https://github.com/planetary-social/planetary-ios/wiki/Known-Issues)
 * [Product Roadmap](https://github.com/planetary-social/planetary-ios/wiki/Product-Roadmap)
 * [Debugging](https://github.com/planetary-social/planetary-ios/wiki/Debugging)
