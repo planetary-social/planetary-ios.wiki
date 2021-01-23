@@ -9,6 +9,6 @@
 > Find out what we allow and don't allow when you're using the Planetary app
 
 
-#### [Release Notes]
+#### [Release Notes](https://github.com/planetary-social/planetary-ios/releases)
 > Find out what's changed in Planetary with our extensive release notes
 
