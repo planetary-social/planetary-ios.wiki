@@ -6,3 +6,15 @@ Once you're in the debug menu, scroll down to the "Configurations" section. You 
 * Add new configuration from secret 
 
 Select the configuration that has a checkmark next to it. Look for a section titled "Identity and Secret (Tap to Copy)". You'll see your public and private keys there. Copy both to a secure place such as a password vault. 
+
+## Can you say that again?
+
+Okay, try this. Your key is pretty easy to get at, just a few menus deep.  
+
+1. Tap on your profile icon, then press settings.
+1. Choose Advanced Settings
+1. Open Dangerous and powerful debug menu
+1. Under configurations you should see scuttlebutt identities.
+1. Choose your identity 
+
+You can delete or tap to copy your identity there. This is also where you can create new identities if i you want to use multiple accounts within your single app.
