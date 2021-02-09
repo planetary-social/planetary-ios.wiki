@@ -9,4 +9,6 @@
 
 #### Getting started
 * [Why do you ask for my birth year?](https://github.com/planetary-social/planetary-ios/wiki/Birth-Year/)
-* [Identity instead of account. What's a key and how do you back it up?](https://github.com/planetary-social/planetary-ios/wiki/Identity-vs-Account)
+* [How is an Identity different from an Account?](https://github.com/planetary-social/planetary-ios/wiki/Identity-vs-Account)
+* [[Finding Pubs]]
+* [Backing Up Your Key](https://github.com/planetary-social/planetary-ios/wiki/Backing-Up-Your-Key) is highly recommended.
