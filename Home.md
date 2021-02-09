@@ -1,6 +1,6 @@
 *Welcome to the Planetary wiki.* 
 
-We are thrilled to have you testing Planetary with us! If you’ve found a bug, or just think the app could be better, we want to hear from you. 
+We are thrilled to have you using Planetary with us! If you’ve found a bug, or just think the app could be better, we want to hear from you. 
 
 If you have ideas and you want to know whether or not they’re already on our roadmap, definitely take a look at [our wiki](https://github.com/planetary-social/planetary-ios/wiki) pages. 
 
