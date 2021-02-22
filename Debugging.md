@@ -1,6 +1,6 @@
 # Log Access
 
-To access the Debug menu, give your device a good side-to-side shake. (really. Hold it with both hands and shake it from side to side.) It might not be totally obvious that you can scroll, but you can. Scroll down to the bottom of the debug menu and look for "Download Logs" under "Operations". 
+To access the Debug menu, open Planetary and give your device a good side-to-side shake. (really. Hold it with both hands and shake it from side to side.) It might not be totally obvious that you can scroll, but you can. Scroll down to the bottom of the debug menu and look for "Download Logs" under "Operations". 
 
 # Reinstalling
 
