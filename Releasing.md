@@ -9,9 +9,9 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 	- [ ] For each secret key run `pod keys set {key} {value}`
 
 #  Build & Upload
+- [ ] Ask @rabble to manually update the preloaded feed (TODO: document and/or automate this process)
 - [ ] Checkout the latest commit of the `master` branch.
 - [ ] Increment the build number and version number if necessary, following [Semantic Versioning](￼) guidelines
-- [ ] Ask @rabble to manually update the preloaded feed (TODO: document and/or automate this process)
 - [ ] Copy the `Shared.release.xcconfig` file with build secrets from [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios). If you have checked out the `planetary-config-ios` repo in the same directory as `planetary-ios` then you can just run the following command from the `planetary-ios`  directory:
 ```
  cp ../planetary-config-ios/Shared.release.xcconfig Source/Controller/Configs/
