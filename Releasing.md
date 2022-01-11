@@ -11,6 +11,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 #  Build & Upload
 - [ ] Ask @rabble to manually update the preloaded feed (TODO: document and/or automate this process)
 - [ ] Checkout the latest commit of the `master` branch.
+- [ ] Create a release branch including the version number like `release/1.0.16`.
 - [ ] Increment the build number and version number if necessary, following [Semantic Versioning](￼) guidelines
 - [ ] Copy the `Shared.release.xcconfig` file with build secrets from [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios). If you have checked out the `planetary-config-ios` repo in the same directory as `planetary-ios` then you can just run the following command from the `planetary-ios`  directory:
 ```
@@ -42,8 +43,10 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 
 # After QA & App Store Review Approval
 - [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
+- [ ] Update the changelog in Zendesk.
 - [ ] Tag the deployed commit with the semantic version number i.e. "1.0.7".
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and changelog entries.
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
+- [ ] Merge the release branch into `master`
 - [ ] (Optional) Post release notes from the Planetary accont on SSB and other social media.
 - [ ] Update this wiki page with any procedural changes.
