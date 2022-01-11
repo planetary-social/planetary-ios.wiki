@@ -43,7 +43,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 
 # After QA & App Store Review Approval
 - [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
-- [ ] Update the changelog in Zendesk.
+- [ ] Create a new page in the [Release Notes section in Zendesk](https://planetarysupport.zendesk.com/hc/en-us/categories/360002335853-Release-Notes).
 - [ ] Tag the deployed commit with the semantic version number i.e. "1.0.7".
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and changelog entries.
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
