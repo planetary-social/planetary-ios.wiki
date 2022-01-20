@@ -10,7 +10,10 @@ Once you're in the debug menu, scroll down to the "Configurations" section. You 
 Select the configuration that has a checkmark next to it. Look for a section titled "Identity and Secret (Tap to Copy)". You'll see your public and private keys there. Copy both to a secure place such as a password vault. 
 
 ## Migrating Your Key
-Once you have your key, you can follow the same steps to open the debug menu on a new device and add your configuration. 
+Once you have your key, you should be able follow the same steps to open the debug menu on a new device and add your configuration. That doesn't work but we're tracking the issue at #[285](https://github.com/planetary-social/planetary-ios/issues/285)
+
+Note that posting (or commenting or following or :heart:) from one device with your account running on a second device is a great way to irrevocably break your account.  
+
 ## Can you say that again?
 
 Okay, try this. Your key is pretty easy to get at, just a few menus deep.  
