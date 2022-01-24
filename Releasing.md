@@ -38,7 +38,9 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Distribute the TestFlight build to the appropriate groups and conduct UAT if necessary.
 
 # Submit for review
-- [ ] Fill out the [App Store page](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight), selecting "Manually release this version" in the Version Release Section. When finished click "Submit for Review".
+- [ ] Fill out the [App Store page](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight) 
+- [ ] Select "Manually release this version" in the Version Release Section unless you have already completed testing and want the build to go out automatically. 
+- [ ] Click "Submit for Review".
 - [ ] Perform final QA testing.
 
 # After QA & App Store Review Approval
