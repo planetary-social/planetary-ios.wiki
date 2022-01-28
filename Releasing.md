@@ -9,7 +9,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 	- [ ] For each secret key run `pod keys set {key} {value}`
 
 #  Build & Upload
-- [ ] Ask @rabble to manually update the preloaded feed (TODO: document and/or automate this process)
+- [ ] Update the preloaded feed using the instructions at https://github.com/planetary-social/feed_seralizer/blob/main/README.md
 - [ ] Checkout the latest commit of the `master` branch.
 - [ ] Create a release branch including the version number like `release/1.0.16`.
 - [ ] Increment the build number and version number if necessary, following [Semantic Versioning](￼) guidelines
