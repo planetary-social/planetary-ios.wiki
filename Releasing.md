@@ -50,5 +50,5 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and changelog entries.
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
 - [ ] Merge the release branch into `master`
-- [ ] (Optional) Post release notes from the Planetary accont on SSB and other social media.
+- [ ] (Optional) Post release notes from the Planetary account on SSB and other social media.
 - [ ] Update this wiki page with any procedural changes.
