@@ -51,4 +51,5 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
 - [ ] Merge the release branch into `master`
 - [ ] (Optional) Post release notes from the Planetary account on SSB and other social media.
+- [ ] Manually upload dSYM to Bugsnag
 - [ ] Update this wiki page with any procedural changes.
