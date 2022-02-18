@@ -4,6 +4,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 # First Time Setup
 - [ ] Check out [planetary-ios](https://github.com/planetary-social/planetary-ios) and follow the Developer Installation instructions in the [README.md](https://github.com/planetary-social/planetary-ios/blob/master/README.md).
 - [ ] Check out [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios) repository.
+- [ ] `brew install mono0926/license-plist/license-plist` to install the tool that generates our acknowledgements.
 - [ ] Get added to the Verse Communications Apple Developer team with Manager permissions or higher.
 - [ ] Ask an existing team members for the secrets stored in `cocoapods-keys`
 	- [ ] For each secret key run `pod keys set {key} {value}`
