@@ -19,6 +19,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
  cp ../planetary-config-ios/Shared.release.xcconfig Source/Configs/
 ```
 
+- [ ] Copy the bugsnag API key into the Upload Bugsnag dSYM build script phase (#360)
 - [ ] Select 'Any iOS Device' as the build destination and run Product → Archive
 - [ ] From the Xcode Archives window, choose your archive and click "Distribute App"
 - [ ] Follow the prompts, selecting the following values:
