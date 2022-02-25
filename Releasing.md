@@ -21,6 +21,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 
 - [ ] Copy the bugsnag API key into the Upload Bugsnag dSYM build script phase (#360)
 - [ ] Select 'Any iOS Device' as the build destination and run Product → Archive
+- [ ] Run `git reset --hard HEAD` in your local Git repo to remove the secrets from `Shared.release.xcconfig`. **Warning: this will erase any other uncommitted changes in your repository.**
 - [ ] From the Xcode Archives window, choose your archive and click "Distribute App"
 - [ ] Follow the prompts, selecting the following values:
 ```
@@ -32,7 +33,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - Re-sign "Planetary": Automatically manage signing
 ```
 - [ ] At the end of the the wizard, click "Upload"
-- [ ] Run `git reset --hard HEAD` in your local Git repo to remove the secrets from `Shared.release.xcconfig`. **Warning: this will erase any other uncommitted changes in your repository.**
+
 
 # Deploy to TestFlight
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
