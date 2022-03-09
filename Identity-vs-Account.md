@@ -12,4 +12,4 @@ Planetary never stores a copy of your keys, we never see it, they are yours and 
 How do I get my key? 
 ---------------------
 
-See [[Backing Up & Restoring your Identity]] for details.
+See [[Backing Up & Restoring Your Identity]] for details.
