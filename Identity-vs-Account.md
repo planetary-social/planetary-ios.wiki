@@ -12,4 +12,4 @@ Planetary never stores a copy of your keys, we never see it, they are yours and 
 How do I get my key? 
 ---------------------
 
-See [Backing Up Your Key](https://github.com/planetary-social/planetary-ios/wiki/Backing-Up-Your-Key) for details.
+See [[Backing Up & Restoring your Identity]] for details.
