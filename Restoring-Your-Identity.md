@@ -1,4 +1,4 @@
-Once you have backed up your key, you should be able open Planetary on the new device and restore it using the steps below. If you are migrating your key to an app other than Planetary, follow the instructions for that app. Migrating your key presents many opportunities to create a [[Forked Feed]] which is very bad! Exercise caution and get help if you need it.
+Once you have [[backed up your key|Backing Up Your Key]], you should be able open Planetary on the new device and restore it using the steps below. If you are migrating your key to an app other than Planetary, follow the instructions for that app. Migrating your key presents many opportunities to create a [[Forked Feed]] which is very bad! Exercise caution and get help if you need it.
 
 1. Launch Planetary. If you are presented with the onboarding screens you must go through them. Feel free to enter a fake name. You can delete this profile later.
 2. In Planetary, tap your Avatar / profile icon in the top left to open the side menu
