@@ -1,1 +1,1 @@
-We know there are issues! And as we get more bug reports and feature requests from you, our users, we'll document them here so you know what we're already working on. Until then, please [let us know](https://github.com/planetary-social/planetary-ios/issues) what needs to be improved!
+We know there are issues! We track all known bugs and issues on [Github](https://github.com/planetary-social/planetary-ios/issues). Please open issues and let us know what needs to be improved!
