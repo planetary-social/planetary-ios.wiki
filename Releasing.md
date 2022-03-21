@@ -14,6 +14,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Checkout the latest commit of the `master` branch.
 - [ ] Create a release branch including the version number like `release/1.0.16`.
 - [ ] Increment the build number and version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines
+- [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
 - [ ] Copy the `Shared.release.xcconfig` file with build secrets from [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios). If you have checked out the `planetary-config-ios` repo in the same directory as `planetary-ios` then you can just run the following command from the `planetary-ios`  directory:
 ```
  cp ../planetary-config-ios/Shared.release.xcconfig Source/Configs/
@@ -47,7 +48,6 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Perform final QA testing.
 
 # After QA & App Store Review Approval
-- [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
 - [ ] Create a new page in the [Release Notes section in Zendesk](https://planetarysupport.zendesk.com/hc/en-us/categories/360002335853-Release-Notes).
 - [ ] Tag the deployed commit with the semantic version number i.e. "1.0.7".
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and changelog entries.
