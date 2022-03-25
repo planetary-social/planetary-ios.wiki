@@ -13,28 +13,14 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Update the preloaded feed using the instructions at https://github.com/planetary-social/feed_seralizer/blob/main/README.md
 - [ ] Checkout the latest commit of the `master` branch.
 - [ ] Create a release branch including the version number like `release/1.0.16`.
-- [ ] Increment the build number and version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines
+- [ ] Increment the build number and version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines.
 - [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
 - [ ] Copy the `Shared.release.xcconfig` file with build secrets from [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios). If you have checked out the `planetary-config-ios` repo in the same directory as `planetary-ios` then you can just run the following command from the `planetary-ios`  directory:
 ```
  cp ../planetary-config-ios/Shared.release.xcconfig Source/Configs/
 ```
-
-- [ ] Copy the bugsnag API key into the Upload Bugsnag dSYM build script phase (#360)
-- [ ] Select 'Any iOS Device' as the build destination and run Product → Archive
+- [ ] Run `fastlane beta` to build and upload the app to TestFlight.
 - [ ] Run `git reset --hard HEAD` in your local Git repo to remove the secrets from `Shared.release.xcconfig`. **Warning: this will erase any other uncommitted changes in your repository.**
-- [ ] From the Xcode Archives window, choose your archive and click "Distribute App"
-- [ ] Follow the prompts, selecting the following values:
-```
-- method of distribution: App Store Connect
-- destination: Upload
-- Include bitcode for iOS content: unchecked
-- Upload you app's symbols: checked
-- Manage Version and Build Number: checked
-- Re-sign "Planetary": Automatically manage signing
-```
-- [ ] At the end of the the wizard, click "Upload"
-
 
 # Deploy to TestFlight
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
