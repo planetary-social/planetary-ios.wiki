@@ -6,8 +6,11 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Check out [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios) repository.
 - [ ] `brew install mono0926/license-plist/license-plist` to install the tool that generates our acknowledgements.
 - [ ] Get added to the Verse Communications Apple Developer team with Manager permissions or higher.
-- [ ] Ask an existing team members for the secrets stored in `cocoapods-keys`
-	- [ ] For each secret key run `pod keys set {key} {value}`
+- [ ] Ask an existing team members for the build secrets file and copy it to `Resources/Secrets.release.plist`.
+- [ ] Tell git to never commit changes to the secrets
+```
+git update-index --skip-worktree Resources/Secrets.release.plist
+```
 
 #  Build & Upload
 - [ ] Update the preloaded feed using the instructions at https://github.com/planetary-social/feed_seralizer/blob/main/README.md
@@ -15,12 +18,8 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 - [ ] Create a release branch including the version number like `release/1.0.16`.
 - [ ] Increment the build number and version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines.
 - [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
-- [ ] Copy the `Shared.release.xcconfig` file with build secrets from [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios). If you have checked out the `planetary-config-ios` repo in the same directory as `planetary-ios` then you can just run the following command from the `planetary-ios`  directory:
-```
- cp ../planetary-config-ios/Shared.release.xcconfig Source/Configs/
-```
 - [ ] Run `fastlane beta` to build and upload the app to TestFlight.
-- [ ] Run `git reset --hard HEAD` in your local Git repo to remove the secrets from `Shared.release.xcconfig`. **Warning: this will erase any other uncommitted changes in your repository.**
+- [ ] Commit changes from the build
 
 # Deploy to TestFlight
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
