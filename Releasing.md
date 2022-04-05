@@ -16,7 +16,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Update the preloaded feed using the instructions at https://github.com/planetary-social/feed_seralizer/blob/main/README.md
 - [ ] Checkout the latest commit of the `master` branch.
 - [ ] Create a release branch including the version number like `release/1.0.16`.
-- [ ] Increment the version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines. Fastlane will automatically bump the build number.
+- [ ] Increment the version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines. You can do this by running `fastlane bump {major, minor, or patch}`. Fastlane will automatically bump the build number later on.
 - [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
 - [ ] Run `fastlane beta` to build and upload the app to TestFlight.
 - [ ] Commit changes
