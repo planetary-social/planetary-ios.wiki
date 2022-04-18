@@ -40,5 +40,5 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Merge the release branch into `master`
 - [ ] Post release notes to Planetary account at https://planetary.rocks. (Connect to replicate with `sbot gossip.connect "net:planetary.rocks:8008~shs:l1sGqWeCZRA99gN+t9sI6+UOzGcHq3KhLQUYEwb4DCo="`)
 - [ ] Post release notes on Twitter
-- [ ] Post release notes on Discord
+- [ ] Post release notes on [Discord](https://discord.com/channels/776485686181363729/776485686181363732)
 - [ ] Update this wiki page with any procedural changes.
