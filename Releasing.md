@@ -38,5 +38,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and a link to the CHANGELOG.
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
 - [ ] Merge the release branch into `master`
-- [ ] (Optional) Post release notes from the Planetary account on SSB and other social media.
+- [ ] Post release notes to Planetary account at https://planetary.rocks. (Connect to replicate with `sbot gossip.connect "net:planetary.rocks:8008~shs:l1sGqWeCZRA99gN+t9sI6+UOzGcHq3KhLQUYEwb4DCo="`)
+- [ ] Post release notes on Twitter
+- [ ] Post release notes on Discord
 - [ ] Update this wiki page with any procedural changes.
