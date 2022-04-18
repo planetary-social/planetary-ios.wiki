@@ -2,7 +2,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 
 
 # First Time Setup
-- [ ] Check out [planetary-ios](https://github.com/planetary-social/planetary-ios) and follow the Developer Installation instructions in the [README.md](https://github.com/planetary-social/planetary-ios/blob/master/README.md).
+- [ ] Check out [planetary-ios](https://github.com/planetary-social/planetary-ios) and follow the Developer Installation instructions in the [README.md](https://github.com/planetary-social/planetary-ios/blob/main/README.md).
 - [ ] Check out [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios) repository.
 - [ ] `brew install mono0926/license-plist/license-plist` to install the tool that generates our acknowledgements.
 - [ ] Get added to the Verse Communications Apple Developer team with Manager permissions or higher.
@@ -17,7 +17,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Create a release branch including the version number like `release/1.0.16`.
 - [ ] Update the preloaded feed using the instructions at https://github.com/planetary-social/feed_seralizer/blob/main/README.md
 - [ ] Increment the version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines. You can do this by running `fastlane bump {major, minor, or patch}`. Fastlane will automatically bump the build number later on.
-- [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/master/CHANGELOG.md) in the Github repository.
+- [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/main/CHANGELOG.md) in the Github repository.
 - [ ] Run `fastlane beta` to build and upload the app to TestFlight.
 - [ ] Commit changes
 
@@ -37,7 +37,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Tag the deployed commit with the semantic version number i.e. "1.0.7".
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and a link to the CHANGELOG.
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
-- [ ] Merge the release branch into `master`
+- [ ] Merge the release branch into `main`
 - [ ] Post release notes to Planetary account at https://planetary.rocks. (Connect to replicate with `sbot gossip.connect "net:planetary.rocks:8008~shs:l1sGqWeCZRA99gN+t9sI6+UOzGcHq3KhLQUYEwb4DCo="`)
 - [ ] Post release notes on Twitter
 - [ ] Post release notes on [Discord](https://discord.com/channels/776485686181363729/776485686181363732)
