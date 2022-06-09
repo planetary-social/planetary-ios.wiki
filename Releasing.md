@@ -27,7 +27,11 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Distribute the TestFlight build to the appropriate groups and conduct UAT if necessary.
 
 # Submit for review
-- [ ] Fill out the [App Store page](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight) 
+- [ ] Translate the CHANGELOG into release notes by removing GitHub issue numbers and overly technical language.
+- [ ] Ask Sebastian to translate release notes into Spanish.
+- [ ] Ask Filip to translate release notes into Polish.
+- [ ] Open [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight) and click "Create a Release" in the top left.
+- [ ] Put the release notes in the What's New In This Version section for each language. You can change the language at the top.
 - [ ] Select "Manually release this version" in the Version Release Section unless you have already completed testing and want the build to go out automatically. 
 - [ ] Click "Submit for Review".
 - [ ] Perform final QA testing.
