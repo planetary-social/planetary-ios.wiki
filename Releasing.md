@@ -37,6 +37,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Perform final QA testing.
 
 # After QA & App Store Review Approval
+- [ ] Do a final check of [TestFlight feedback](https://appstoreconnect.apple.com/apps/1481617318/testflight/screenshots?appPlatform=IOS&preReleaseVersionId=2bc4c851-1818-4466-b04a-b9b4b9a282d5&sort=-timestamp) and [Github issues](https://github.com/planetary-social/planetary-ios/issues) for any blocking bugs.
 - [ ] Create a new page in the [Release Notes section in Zendesk](https://planetarysupport.zendesk.com/hc/en-us/categories/360002335853-Release-Notes).
 - [ ] Tag the deployed commit with the semantic version number i.e. "1.0.7".
 - [ ] Create a [Github Release](https://github.com/planetary-social/planetary-ios/releases/new), copying in the tag name and a link to the CHANGELOG.
