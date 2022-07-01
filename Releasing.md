@@ -1,10 +1,10 @@
-If you are a Planetary employee who wants to know how to release Planetary's iOS app you have come to the right place.
-
+If you are a Planetary employee who wants to know how to release Planetary's iOS app you have come to the right place. If you want to release a fork of Planetary this might be helpful too.
 
 # First Time Setup
-- [ ] Check out [planetary-ios](https://github.com/planetary-social/planetary-ios) and follow the Developer Installation instructions in the [README.md](https://github.com/planetary-social/planetary-ios/blob/main/README.md).
+- [ ] Check out [planetary-ios](https://github.com/planetary-social/planetary-ios) and follow the Developer Installation instructions in the [CONTRIBUTING.md](https://github.com/planetary-social/planetary-ios/blob/main/CONTRIBUTING.md).
 - [ ] Check out [planetary-social/planetary-config-ios](https://github.com/planetary-social/planetary-config-ios) repository.
 - [ ] `brew install mono0926/license-plist/license-plist` to install the tool that generates our acknowledgements.
+- [ ] Install fastlane: `brew install fastlane`
 - [ ] Get added to the Verse Communications Apple Developer team with Manager permissions or higher.
 - [ ] Ask an existing team members for the build secrets file and copy it to `Resources/Secrets.release.plist`.
 - [ ] Tell git to never commit changes to the secrets
