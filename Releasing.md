@@ -11,6 +11,10 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 ```
 git update-index --skip-worktree Resources/Secrets.release.plist
 ```
+- [ ] Get credentials for Twitter.
+- [ ] Get credentials for Zendesk.
+- [ ] Get credentials for the Planetary SSB account at https://planetary.rocks
+- [ ] Join our Discord or Matrix server (they are bridged together).
 
 #  Build & Upload
 - [ ] Checkout the latest commit of the `main` branch.
