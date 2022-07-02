@@ -28,7 +28,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 # Deploy to TestFlight
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
 - [ ] Click on the build in the TestFlight Dashboard and fill out the Test Details box.
-- [ ] Distribute the TestFlight build to the appropriate groups and conduct UAT if necessary.
+- [ ] Click the + button in the Groups section and add the "Beta Public" group to distribute the build to our public beta testers.
 
 # Submit for review
 - [ ] Translate the CHANGELOG into release notes by removing GitHub issue numbers and overly technical language.
