@@ -5,7 +5,7 @@ We know there are issues! We track all known bugs and issues on [Github](https:/
 Sometimes things go wrong and the data in Planetary can be corrupted. When this happens Planetary will usually show an error message right after the app opens that says something about a "Start Error". If this happens to you the best thing to do is tap "Try Again". If you see the error message again then your database is likely corrupted.
 
 But not to worry. Due to the peer-to-peer nature of the Secure Scuttlebutt network there are likely several friends and pub servers with a full copy of your profile and data. Syncing your data from other peers can take some time, but it's easy to do. Follow these steps:
-1. Delete the Planetary app from your phone.
+1. Delete the Planetary app from your phone. If you are using macOS, you must also delete `~/Library/Containers/Planetary` (note: this Library folder is hidden, so you either have to enable the option to show hidden items, or use Go → Go to folder in the Finder menu bar).
 2. Open the App Store and download Planetary again.
 3. Launch Planetary.
 4. If you are greeted with an empty home feed then Planetary found your identity and is resyncing your feed. Leave your phone open with Planetary running so it has time to sync your data. 
