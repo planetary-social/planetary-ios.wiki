@@ -23,7 +23,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Increment the version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines. You can do this by running `fastlane bump_{major, minor, or patch}`. Fastlane will automatically bump the build number later on.
 - [ ] Update [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/main/CHANGELOG.md) in the Github repository.
 - [ ] Run `fastlane beta` to build and upload the app to TestFlight.
-- [ ] Commit changes
+- [ ] Commit changes and push.
 
 # Deploy to TestFlight
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
@@ -34,10 +34,10 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Translate the CHANGELOG into release notes by removing GitHub issue numbers and overly technical language.
 - [ ] Ask Sebastian to translate release notes into Spanish.
 - [ ] Ask Filip to translate release notes into Polish.
-- [ ] Open [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight) and click "Create a Release" in the top left.
+- [ ] Open [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight) and click the blue plus button in the top left.
 - [ ] Put the release notes in the What's New In This Version section for each language. You can change the language at the top.
 - [ ] Select "Manually release this version" in the Version Release Section unless you have already completed testing and want the build to go out automatically. 
-- [ ] Click "Submit for Review".
+- [ ] Click "Add for Review".
 - [ ] Perform final QA testing.
 
 # After QA & App Store Review Approval
