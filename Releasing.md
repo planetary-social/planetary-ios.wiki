@@ -35,8 +35,11 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Ask Sebastian to translate release notes into Spanish.
 - [ ] Ask Filip to translate release notes into Polish.
 - [ ] Open [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight) and click the blue plus button in the top left.
+- [ ] Enter the version number, like "1.3.4" and click ok.
 - [ ] Put the release notes in the What's New In This Version section for each language. You can change the language at the top.
+- [ ] Select the correct build in the Build section.
 - [ ] Select "Manually release this version" in the Version Release Section unless you have already completed testing and want the build to go out automatically. 
+- [ ] Click "Save" in the top right.
 - [ ] Click "Add for Review".
 - [ ] Perform final QA testing.
 
