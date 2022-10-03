@@ -11,7 +11,7 @@ If you are a Planetary employee who wants to know how to release Planetary's iOS
 ```
 git update-index --skip-worktree Resources/Secrets.release.plist
 ```
-- [ ] Get credentials for Twitter.
+- [ ] Get credentials for Radaar.
 - [ ] Get credentials for Zendesk.
 - [ ] Get credentials for the Planetary SSB account at https://planetary.rocks
 - [ ] Join our Discord or Matrix server (they are bridged together).
@@ -51,6 +51,6 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Click "Release this Version" in [App Store Connect](https://appstoreconnect.apple.com/apps/1481617318/appstore/ios/version/inflight)
 - [ ] Merge the release branch into `main` and delete it.
 - [ ] Post release notes to Planetary account at https://planetary.rocks. (Connect to replicate with `sbot gossip.connect "net:planetary.rocks:8008~shs:l1sGqWeCZRA99gN+t9sI6+UOzGcHq3KhLQUYEwb4DCo="`)
-- [ ] Post release notes on Twitter
+- [ ] Post release notes on [Radaar](https://radaar.io)
 - [ ] Post release notes on [Discord](https://discord.com/channels/776485686181363729/776485686181363732)
 - [ ] Update this wiki page with any procedural changes.
