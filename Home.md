@@ -16,5 +16,3 @@ We currently use three different systems for issue tracking:
 - [Zendesk](https://planetarysupport.zendesk.com/) is what we use for help requests and reporting abuse. Zendesk requests are private. When you report abuse of flag a post, that information goes into Zendesk. 
 - [GitHub](https://github.com/planetary-social) is where we’re doing our development. You are welcome to request features and  document and report bugs in GitHub.  As we grow, we’ll add guidelines for bug reporting and feature requests, but for now just do your best to be specific about what you need and how critical it is. 
 - TestFlight handles all of our crash reporting, and makes it easy to submit screenshots with  feedback. If a bug or glitch or source of frustration is easier to report via TestFlight, use it. We’d rather have your input than a fully researched GitHub issue. 
-
-_(Testing the RSS feed)_
