@@ -13,11 +13,11 @@ In Debug options under the "Operations" section, tap "Export database." Dependin
 
 # Reset Forked Feed Protection
 
-This is found under the "Configurations" options, by tapping on your profile name, then under "Statistics" you'll see the option to "Reset Forked Feed Protection". [[Forked Feed]] Protection is a simple fail-safe state used when Planetary is restoring your data. It checks the total number of posts in your keys and remains on until the restore process matches that number of posts. When restoring is complete there are rare cases where your local number of posts differs from what others' records show during the data restoration. Tapping on "Reset Forked Feed Protection" removes this fail-safe, and allows you to post on Plantary.
+This is found under the "Configurations" options; by tapping on your profile name, then under "Statistics" you'll see the option to "Reset Forked Feed Protection". [[Forked Feed]] Protection is a simple fail-safe state used when Planetary is restoring your data. It checks the total number of posts in your keys and remains on until the restore process matches that number of posts. When restoring is complete, there are rare cases where your local number of posts differs from what others' records show during the data restoration. Tapping on "Reset Forked Feed Protection" removes this fail-safe and allows you to post on Planetary.
 
 # Reinstalling
 
-If you reinstall Planetary the first thing you'll see is the "Let's get started" bar. You can click that to start from scratch with a new account but if you want your old account back, you should definitely not touch that button. Instead, give your device a good side-to-side shake to pull up the Debug menu.
+If you reinstall Planetary, the first thing you'll see is the "Let's get started" bar. You can click that to start from scratch with a new account but if you want your old account back, you should definitely not touch that button. Instead, give your device a good side-to-side shake to pull up the Debug menu.
 
 You'll also need to find your `.ssb` folder, in your file system. 
 
