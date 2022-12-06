@@ -1,10 +1,15 @@
+
 # Debugging Options
 
-Tap on your profile to reveal the left side menu panel, tap "Settings", scroll to the bottom and tap "Advanced Settings", then note the precaution text under "Dangerous and powerful debug..." and tap that to see all debugging features.
+All debugging options are found in Settings. Tap on your profile avatar to reveal the left side menu panel, tap "Settings", scroll to the bottom, and tap "Advanced Settings", then being mindful of the precautionary text under "Dangerous and powerful debug..." tap that to see all debugging options.
 
 # Log Access
 
-In the Debug options under "Operations" tap "Export logs" and select an export option. 
+In the Debug options under the "Operations" section, tap "Export logs" and select an export option. 
+
+# Export data
+
+In Debug options under the "Operations" section, tap "Export database." Depending on the size of your data it may take several minutes for the app to prepare your data for export. A zip file will be generated and iOS will prompt you with options available to you.
 
 # Reinstalling
 
