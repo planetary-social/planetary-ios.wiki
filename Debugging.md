@@ -11,6 +11,10 @@ In the Debug options under the "Operations" section, tap "Export logs" and selec
 
 In Debug options under the "Operations" section, tap "Export database." Depending on the size of your data it may take several minutes for the app to prepare your data for export. A zip file will be generated and iOS will prompt you with options available to you.
 
+# Reset Forked Feed Protection
+
+This is found under the "Configurations" options, by tapping on your profile name, then under "Statistics" you'll see the option to "Reset Forked Feed Protection". [[Forked Feed Protection]] 
+
 # Reinstalling
 
 If you reinstall Planetary the first thing you'll see is the "Let's get started" bar. You can click that to start from scratch with a new account but if you want your old account back, you should definitely not touch that button. Instead, give your device a good side-to-side shake to pull up the Debug menu.
