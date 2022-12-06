@@ -1,6 +1,3 @@
-### Planetary Support
-
-
 #### [About Planetary](https://github.com/planetary-social/planetary-ios/wiki/About-Planetary)
 > Find out how Planetary works and how to use its most common features
 
