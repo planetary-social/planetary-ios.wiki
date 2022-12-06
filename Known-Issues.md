@@ -9,7 +9,7 @@ But not to worry. Due to the peer-to-peer nature of the Secure Scuttlebutt netwo
 2. Open the App Store and download Planetary again.
 3. Launch Planetary.
 4. If you are greeted with an empty home feed then Planetary found your identity and is resyncing your feed. Leave your phone open with Planetary running so it has time to sync your data. 
-5. If you see the onboarding screens then give your device a firm shake to open the debug menu.
+5. If you see the onboarding screens skip them and go to the Debug options.
 6. On the debug menu, scroll down to the Configurations section. You should see your profile name listed there. Tap on it.
 7. On the screen for your profile, tap "Select" in the top right corner.
 8. Planetary will log you out and start resyncing your feed. Leave your phone open with Planetary running so it has time to sync your data. 
