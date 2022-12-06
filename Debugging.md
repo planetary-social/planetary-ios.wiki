@@ -1,6 +1,10 @@
+# Debugging Options
+
+Tap on your profile to reveal the left side menu panel, tap "Settings", scroll to the bottom and tap "Advanced Settings", then note the precaution text under "Dangerous and powerful debug..." and tap that to see all debugging features.
+
 # Log Access
 
-To access the Debug menu, open Planetary and give your device a good side-to-side shake. (really. Hold it with both hands and shake it from side to side.) It might not be totally obvious that you can scroll, but you can. Scroll down to the bottom of the debug menu and look for "Download Logs" under "Operations". 
+In the Debug options under "Operations" tap "Export logs" and select an export option. 
 
 # Reinstalling
 
