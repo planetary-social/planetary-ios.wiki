@@ -6,7 +6,7 @@ If you're just getting started, [About Planetary](https://github.com/planetary-s
 
 If you have ideas and you want to know whether or not they’re already on our roadmap, definitely take a look at [our wiki](https://github.com/planetary-social/planetary-ios/wiki) pages. 
 
-* [About-Planetary,-Rules,-&-Release-Notes]
+* [About-Planetary,-Rules,-&-Release-Notes](https://github.com/planetary-social/planetary-ios/wiki/About-Planetary,-Rules,-&-Release-Notes)
 * [Known Issues](https://github.com/planetary-social/planetary-ios/wiki/Known-Issues)
 * [Product Roadmap](https://github.com/planetary-social/planetary-ios/wiki/Product-Roadmap)
 * [[Contributing]]
