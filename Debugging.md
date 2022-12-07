@@ -17,8 +17,8 @@ This is found under the "Configurations" options; by tapping on your profile nam
 
 # Reinstalling
 
-If you reinstall Planetary, the first thing you'll see is the "Let's get started" bar. You can click that to start from scratch with a new account but if you want your old account back, you should definitely not touch that button. Instead, give your device a good side-to-side shake to pull up the Debug menu.
+If you reinstall Planetary, the first thing you'll see is the "Let's get started" bar. You can click that to start from scratch with a new account but if you want your old account back, you should definitely not touch that button.
 
 You'll also need to find your `.ssb` folder, in your file system. 
 
-Find the `Add new configuration from secret >` option.
+In the Debug options find the `Add new configuration from secret >` option and follow those instructions. 
