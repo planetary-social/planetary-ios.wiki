@@ -8,7 +8,6 @@ If you have ideas and you want to know whether or not they’re already on our r
 
 * [About Planetary, Rules, & Release Notes](https://github.com/planetary-social/planetary-ios/wiki/About-Planetary,-Rules,-&-Release-Notes)
 * [Known Issues](https://github.com/planetary-social/planetary-ios/wiki/Known-Issues)
-* [Product Roadmap](https://github.com/planetary-social/planetary-ios/wiki/Product-Roadmap)
 * [[Contributing]]
 
 We currently use three different systems for issue tracking:
