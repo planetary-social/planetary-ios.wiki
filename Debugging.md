@@ -1,7 +1,4 @@
-
-# Debugging Options
-
-All debugging options are found in Settings. Tap on your profile avatar to reveal the left side menu panel, tap "Settings", scroll to the bottom, and tap "Advanced Settings", then being mindful of the precautionary text under "Dangerous and powerful debug..." tap that to see all debugging options.
+Planetary has an extensive debug menu that can be used to perform actions and tweak things that aren't quite polished enough to be in the normal Settings menu. To access these, tap on your profile avatar to reveal the left side menu panel, tap "Settings", scroll to the bottom, and tap "Advanced Settings", then being mindful of the precautionary text under "Dangerous and powerful debug..." tap that to see all debugging options.
 
 # Log Access
 
@@ -13,7 +10,9 @@ In Debug options under the "Operations" section, tap "Export database." Dependin
 
 # Reset Forked Feed Protection
 
-This is found under the "Configurations" options; by tapping on your profile name, then under "Statistics" you'll see the option to "Reset Forked Feed Protection". [[Forked Feed]] Protection is a simple fail-safe state used when Planetary is restoring your data. It checks the total number of posts in your keys and remains on until the restore process matches that number of posts. When restoring is complete, there are rare cases where your local number of posts differs from what others' records show during the data restoration. Tapping on "Reset Forked Feed Protection" removes this fail-safe and allows you to post on Planetary.
+[[Forked Feed]] Protection is a simple fail-safe state used to protect you while Planetary is restoring your data. In certain situations you may need to reset it. If you are in doubt please reach out to our support team and we'll walk you through it. 
+
+This option is found under the "Configurations" heading; by tapping on your profile name, then under "Statistics" you'll see the option to "Reset Forked Feed Protection". Planetary keeps track of the total number of posts you have published in your keychain and prevents you from publishing new ones until the restore process matches that number of posts. When restoring is complete, there are rare cases where your local number of posts differs from what others' records show during the data restoration. Tapping on "Reset Forked Feed Protection" removes this fail-safe and allows you to post on Planetary.
 
 # Reinstalling
 
