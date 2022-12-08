@@ -16,8 +16,4 @@ This option is found under the "Configurations" heading; by tapping on your prof
 
 # Reinstalling
 
-If you reinstall Planetary, the first thing you'll see is the "Let's get started" bar. You can click that to start from scratch with a new account but if you want your old account back, you should definitely not touch that button.
-
-You'll also need to find your `.ssb` folder, in your file system. 
-
-In the Debug options find the `Add new configuration from secret >` option and follow those instructions. 
+If you delete and reinstall Planetary, your profile's keys will actually still be in the system keychain and Planetary will launch with them and try to redownload your data from the network. If you want to start a new profile you can choose Logout and Onboard from the debug menu.
