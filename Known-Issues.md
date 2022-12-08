@@ -15,3 +15,11 @@ But not to worry. Due to the peer-to-peer nature of the Secure Scuttlebutt netwo
 8. Planetary will log you out and start resyncing your feed. Leave your phone open with Planetary running so it has time to sync your data. 
 
 While Planetary is restoring your profile it may prevent you from publishing new posts, following new users, joining pubs, and other actions. This is one of the precautions we take to prevent a [[Forked Feed]]. Depending on how many users you follow it may be several hours before you see all the data you had before. 
+
+## Stuck Restoring
+
+After reinstalling Planetary you may be unable to publish new posts. Planetary shows the following error message:
+
+> Planetary is currently restoring your data from the network, and cannot publish new posts at this time.
+
+This message is part of a safeguard against [[Forking your feed|Forked Feed]], but in some cases it can trip when it isn't supposed to. If you think your profile has finished restoring but you are still seeing this message, please reach out to our support team so we can walk you through the process of determining if it's safe to [[reset it|Debugging#reset-forked-feed-protection]].
