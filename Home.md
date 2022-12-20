@@ -1,4 +1,4 @@
-[Website](https://planetary.social) | [iOS Repo](https://github.com/planetary-social/planetary-ios/) | [Matrix](https://matrix.to/#/#planetary:matrix.org) | [Discord](https://discord.gg/aNgVthyHac)
+[Website](https://planetary.social) | [Matrix](https://matrix.to/#/#planetary:matrix.org) | [Discord](https://discord.gg/aNgVthyHac)
 
 *Welcome to the Planetary wiki.* 
 
