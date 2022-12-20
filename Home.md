@@ -1,3 +1,5 @@
+[Website](https://planetary.social) | [iOS Repo](https://github.com/planetary-social/planetary-ios/) | [Matrix](https://matrix.to/#/#planetary:matrix.org) | [Discord](https://discord.gg/aNgVthyHac)
+
 *Welcome to the Planetary wiki.* 
 
 We are thrilled to have you using Planetary with us! If you’ve found a bug, or just think the app could be better, we want to hear from you.
