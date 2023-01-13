@@ -25,10 +25,14 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Run `fastlane beta` to build and upload the app to TestFlight.
 - [ ] Commit changes and push.
 
-# Deploy to TestFlight
-- [ ] Ask Daniel to translate the CHANGELOG into release notes.
+# Deploy to Planetary Employees
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
-- [ ] Click on the build in the TestFlight Dashboard and fill out the Test Details box.
+- [ ] Click on the build in the TestFlight Dashboard and past the CHANGELOG into the Test Details box.
+
+# Deploy to Beta Testers
+- [ ] Deploy the app to Planetary employees (see above)
+- [ ] Ask Daniel to translate CHANGELOG into release notes.
+- [ ] Enter release notes into the Test Details box.
 - [ ] Click the + button in the Groups section and add the "Beta Public" group to distribute the build to our public beta testers.
 
 # Submit for review
