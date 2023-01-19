@@ -45,6 +45,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Select "Manually release this version" in the Version Release Section unless you have already completed testing and want the build to go out automatically. 
 - [ ] Click "Save" in the top right.
 - [ ] Click "Add for Review".
+- [ ] Click "Submit for Review" on the next page.
 - [ ] Perform final QA testing.
 
 # After QA & App Store Review Approval
