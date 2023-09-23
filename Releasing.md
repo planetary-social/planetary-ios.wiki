@@ -32,7 +32,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 
 # Deploy to Beta Testers
 - [ ] Deploy the app to Planetary employees (see above)
-- [ ] Ask Daniel to translate CHANGELOG into release notes.
+- [ ] Translate CHANGELOG into release notes.
 - [ ] Enter release notes into the Test Details box.
 - [ ] Click the + button in the Groups section and add the "Beta Public" group to distribute the build to our public beta testers.
 
