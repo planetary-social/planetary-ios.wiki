@@ -19,8 +19,7 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 - [ ] Update the preloaded feed using the instructions at https://github.com/planetary-social/feed_seralizer/blob/main/README.md
 - [ ] Increment the version number if necessary, following [Semantic Versioning](https://semver.org/) guidelines. You can do this by running `fastlane bump_{major, minor, or patch}`. Fastlane will automatically bump the build number later on.
 - [ ] Update the Unreleased section of the [CHANGELOG.md](https://github.com/planetary-social/planetary-ios/blob/main/CHANGELOG.md) in the Github repository (it will be properly labeled with the version and release number by fastlane).
-- [ ] Run `fastlane beta` to build and upload the app to TestFlight.
-- [ ] Commit changes and push.
+- [ ] Run `fastlane beta` to build and upload the app to TestFlight. The script will commit and push all changes.
 
 # Deploy to Planetary Employees
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
