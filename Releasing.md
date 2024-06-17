@@ -23,7 +23,6 @@ git update-index --skip-worktree Resources/Secrets.release.plist
 
 # Deploy to Planetary Employees
 - [ ] Wait for the build to finish processing in the [TestFlight dashboard](https://appstoreconnect.apple.com/apps/1481617318/testflight/ios).
-- [ ] Click on the build in the TestFlight Dashboard and past the CHANGELOG into the Test Details box.
 
 # Deploy to Beta Testers
 - [ ] Deploy the app to Planetary employees (see above)
